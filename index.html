@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amjad Al-Hitary | Senior Mobile App Developer & Agile Team Leader</title>
+    <meta name="description" content="Amjad Al-Hitary — Senior Flutter Developer & Agile Team Leader with 5+ years of experience building high-performance mobile apps. Expert in clean architecture, Scrum methodology, and cross-platform development.">
+    <meta name="author" content="Amjad Al-Hitary">
+    <meta property="og:title" content="Amjad Al-Hitary | Senior Mobile Developer & Agile Leader">
+    <meta property="og:description" content="5+ years building polished, high-performance Flutter apps with clean code, modern state management, and Agile team leadership.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind.config.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-slate-800 antialiased selection:bg-flutter selection:text-white">
+    <div id="scroll-progress"></div>
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <button id="home-link" type="button" class="flex-shrink-0 flex items-center gap-2 cursor-pointer" aria-label="Back to top">
+                    <i class="fa-brands fa-flutter text-flutter text-3xl"></i>
+                    <span class="font-bold text-xl tracking-tight text-slate-900">Amjad<span class="text-flutter">.dev</span></span>
+                </button>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-slate-600 hover:text-flutter font-medium transition-colors">About</a>
+                    <a href="#skills" class="text-slate-600 hover:text-flutter font-medium transition-colors">Skills</a>
+                    <a href="#projects" class="text-slate-600 hover:text-flutter font-medium transition-colors">Projects</a>
+                    <a href="index-ar.html" class="flex items-center gap-2 text-slate-600 hover:text-flutter font-medium transition-colors" aria-label="Switch to Arabic">
+                        <i class="fa-solid fa-globe"></i> العربية
+                    </a>
+                    <a href="#contact" class="bg-flutter text-white px-5 py-2.5 rounded-lg font-medium hover:bg-flutter-dark transition-colors shadow-lg shadow-flutter/30">
+                        Contact Me
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-flutter focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 space-y-1 flex flex-col">
+                <a href="#about" class="block px-3 py-3 text-base font-medium text-slate-700 hover:text-flutter hover:bg-slate-50 rounded-md">About</a>
+                <a href="#skills" class="block px-3 py-3 text-base font-medium text-slate-700 hover:text-flutter hover:bg-slate-50 rounded-md">Skills</a>
+                <a href="#projects" class="block px-3 py-3 text-base font-medium text-slate-700 hover:text-flutter hover:bg-slate-50 rounded-md">Projects</a>
+                <a href="index-ar.html" class="block px-3 py-3 text-base font-medium text-slate-700 hover:text-flutter hover:bg-slate-50 rounded-md flex items-center gap-2">
+                    <i class="fa-solid fa-globe"></i> العربية
+                </a>
+                <a href="#contact" class="block px-3 py-3 text-base font-medium text-flutter hover:bg-blue-50 rounded-md">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 lg:pt-48 lg:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col-reverse lg:flex-row items-center gap-12">
+        <div class="w-full lg:w-3/5 text-center lg:text-left">
+            <div class="inline-block px-4 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-flutter font-semibold text-sm mb-6 shadow-sm">
+                👋 Available for new opportunities
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">
+                Hi, I'm <span class="gradient-text">Amjad Al-Hitary</span>
+            </h1>
+            <h2 class="text-xl sm:text-2xl font-semibold text-slate-700 mb-6">
+                Senior Mobile App Developer & <span class="text-flutter font-bold">Agile Team Leader</span> <br class="hidden sm:block"/> <span class="text-slate-500 font-medium">Flutter · iOS & Android · Scrum</span>
+            </h2>
+            <p class="text-lg text-slate-600 mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                5+ years of experience building polished, high-performance apps with clean code and modern state management. I turn complex ideas into seamless digital experiences.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                <a href="#projects" class="w-full sm:w-auto text-center px-8 py-3.5 border border-transparent text-base font-medium rounded-lg text-white bg-flutter hover:bg-flutter-dark md:text-lg transition-all shadow-lg shadow-flutter/30">
+                    View Projects <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+                <a href="mailto:amjedjust@gmail.com" class="w-full sm:w-auto text-center px-8 py-3.5 border-2 border-slate-200 text-base font-medium rounded-lg text-slate-700 bg-white hover:bg-slate-50 hover:border-slate-300 md:text-lg transition-all">
+                    Contact Me
+                </a>
+            </div>
+            
+            <!-- Stats Counters -->
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-8 mt-10 pt-8 border-t border-slate-200/60">
+                <div class="text-center">
+                    <span class="block text-3xl font-extrabold text-slate-900 stat-counter" data-target="5">0</span>
+                    <span class="text-sm text-slate-500 font-medium">Years Experience</span>
+                </div>
+                <div class="w-px h-10 bg-slate-200 hidden sm:block"></div>
+                <div class="text-center">
+                    <span class="block text-3xl font-extrabold text-slate-900 stat-counter" data-target="10">0</span>
+                    <span class="text-sm text-slate-500 font-medium">Apps Delivered</span>
+                </div>
+                <div class="w-px h-10 bg-slate-200 hidden sm:block"></div>
+                <div class="text-center">
+                    <span class="block text-3xl font-extrabold text-slate-900 stat-counter" data-target="3">0</span>
+                    <span class="text-sm text-slate-500 font-medium">Teams Led</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="w-full lg:w-2/5 flex justify-center">
+            <div class="profile-portrait relative w-72 h-72 sm:w-96 sm:h-96 rounded-full shadow-2xl border-4 border-white">
+                <img src="assets/profile-photo.jpeg" alt="Portrait of Amjad Al-Hitary" class="h-full w-full rounded-full object-cover">
+                <!-- Decorative floating elements -->
+                <div class="absolute top-10 right-10 bg-white p-3 rounded-xl shadow-lg animate-bounce floating-icon-slow">
+                    <i class="fa-brands fa-apple text-2xl text-slate-800"></i>
+                </div>
+                <div class="absolute bottom-16 left-4 bg-white p-3 rounded-xl shadow-lg animate-bounce floating-icon-slower">
+                    <i class="fa-brands fa-android text-2xl text-green-500"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">About Me</h2>
+                <div class="w-16 h-1 bg-flutter mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-lg text-slate-600 leading-relaxed">
+                    <p>
+                        I am a passionate software engineer with a core focus on mobile development. My background is rooted in a <strong class="text-slate-800">B.A. in Electrical Engineering (Computers & Control)</strong>, which has given me a deep understanding of systems architecture and software design. As an <strong class="text-flutter">Agile Team Leader</strong>, I drive sprint planning, backlog grooming, and retrospectives — delivering high-impact products on time with cross-functional teams.
+                    </p>
+                    <p>
+                        When developing mobile applications, I heavily emphasize <strong class="text-flutter">SOLID principles</strong> and scalable architectures. I believe that writing clean, maintainable code is just as important as delivering a beautiful user interface. My problem-solving mindset allows me to tackle complex state management and API integrations seamlessly.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 shadow-sm text-center">
+                        <i class="fa-solid fa-code text-3xl text-flutter mb-3"></i>
+                        <h3 class="font-bold text-slate-900 mb-1">Clean Code</h3>
+                        <p class="text-sm text-slate-500">SOLID & DRY principles</p>
+                    </div>
+                    <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 shadow-sm text-center">
+                        <i class="fa-solid fa-layer-group text-3xl text-flutter mb-3"></i>
+                        <h3 class="font-bold text-slate-900 mb-1">Architecture</h3>
+                        <p class="text-sm text-slate-500">Scalable & Maintainable</p>
+                    </div>
+                    <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 shadow-sm text-center">
+                        <i class="fa-solid fa-people-group text-3xl text-flutter mb-3"></i>
+                        <h3 class="font-bold text-slate-900 mb-1">Agile Leader</h3>
+                        <p class="text-sm text-slate-500">Scrum & Sprint Delivery</p>
+                    </div>
+                    <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 shadow-sm text-center">
+                        <i class="fa-solid fa-rocket text-3xl text-flutter mb-3"></i>
+                        <h3 class="font-bold text-slate-900 mb-1">Performance</h3>
+                        <p class="text-sm text-slate-500">60fps Smooth UI</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Technical Expertise</h2>
+                <div class="w-16 h-1 bg-flutter mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6 lg:gap-8">
+                
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:border-flutter/30 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-brands fa-flutter text-2xl text-flutter"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Flutter & Dart</h3>
+                    <p class="text-sm text-slate-500">Built multi-feature mobile apps for healthcare, consultation, and service booking flows.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:border-flutter/30 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-layer-group text-2xl text-flutter"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Clean Architecture</h3>
+                    <p class="text-sm text-slate-500">Organized large codebases around separation of concerns, reusability, and maintainability.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:border-flutter/30 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-orange-50 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-users text-2xl text-orange-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Agile & Technical Leadership</h3>
+                    <p class="text-sm text-slate-500">Led cross-functional teams using Agile/Scrum — sprint planning, retrospectives, and iterative product delivery.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:border-flutter/30 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-emerald-50 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-credit-card text-2xl text-emerald-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Payment Integrations</h3>
+                    <p class="text-sm text-slate-500">Seamless integration with payment gateways like HyperPay and URWAY for secure transactions.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:border-flutter/30 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-indigo-50 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-video text-2xl text-indigo-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Real-Time Communication</h3>
+                    <p class="text-sm text-slate-500">Integrated video, voice, and streaming using LiveKit, Agora, Azure, and Zoom SDKs.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:border-flutter/30 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-sitemap text-2xl text-flutter"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">GetX Architecture</h3>
+                    <p class="text-sm text-slate-500">State management, navigation, dependency injection, and scalable app structure from real production apps.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:border-flutter/30 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-server text-2xl text-flutter"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">REST APIs & Dio</h3>
+                    <p class="text-sm text-slate-500">Connected mobile apps to Laravel, ERP, and backend services with structured API handling.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:border-flutter/30 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-database text-2xl text-flutter"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Firebase & Cloud</h3>
+                    <p class="text-sm text-slate-500">Enabled authentication, notifications, and backend-driven features for fast app delivery.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:border-flutter/30 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-violet-50 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-robot text-2xl text-violet-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">AI Agents</h3>
+                    <p class="text-sm text-slate-500">Designed agent workflows for task execution, developer assistance, and security automation.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:border-flutter/30 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-yellow-50 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-brands fa-python text-2xl text-yellow-600"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Python</h3>
+                    <p class="text-sm text-slate-500">Built backend services, automation workflows, and AI-powered tools with Python.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:border-flutter/30 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-language text-2xl text-flutter"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">RTL & Localization</h3>
+                    <p class="text-sm text-slate-500">Built Arabic-first experiences with RTL layouts, dynamic reports, PDF printing, and WebView rendering.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Featured Projects</h2>
+                <div class="w-16 h-1 bg-flutter mx-auto rounded-full"></div>
+                <p class="mt-4 text-slate-600 max-w-2xl mx-auto">A showcase of impactful mobile applications I've developed collaboratively with talented engineering teams. Enterprise-grade solutions successfully launched on global app stores.</p>
+                
+                <!-- Project Filter Tabs -->
+                <div class="flex flex-wrap justify-center gap-3 mt-8" id="project-filters">
+                    <button class="filter-btn active px-5 py-2 rounded-full text-sm font-semibold transition-all" data-filter="all">All Projects</button>
+                    <button class="filter-btn px-5 py-2 rounded-full text-sm font-semibold transition-all" data-filter="mobile">Mobile Apps</button>
+                    <button class="filter-btn px-5 py-2 rounded-full text-sm font-semibold transition-all" data-filter="ai">AI & Backend</button>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="project-card bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="h-48 bg-gradient-to-br from-teal-50 to-blue-100 flex items-center justify-center p-6 relative">
+                        <img src="assets/famcare-main-icon.png" alt="Famcare main app icon" class="h-24 w-24 object-cover rounded-2xl shadow-lg ring-4 ring-white">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-xl text-slate-900">Famcare</h3>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4 flex-grow">Virtual platform for psychiatric clinics and counseling. Built for secure patient-provider journeys and multi-role app flows.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-50 text-blue-700 text-xs px-2.5 py-1 rounded font-medium">Flutter</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded font-medium">BLoC</span>
+                            <span class="bg-green-50 text-green-700 text-xs px-2.5 py-1 rounded font-medium">Healthcare</span>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-slate-100 text-slate-500 mt-auto">
+                            <a class="project-store-link" data-url="https://play.google.com/store/apps/details?id=sa.app.famcare" target="_blank" rel="noopener noreferrer" aria-label="Google Play for Famcare">
+                                <i class="fa-brands fa-google-play hover:text-green-600 cursor-pointer text-lg transition-colors" title="Google Play"></i>
+                            </a>
+                            <a class="project-store-link" data-url="https://apps.apple.com/us/app/1517781498" target="_blank" rel="noopener noreferrer" aria-label="Apple App Store for Famcare">
+                                <i class="fa-brands fa-apple hover:text-slate-900 cursor-pointer text-xl transition-colors" title="App Store"></i>
+                            </a>
+                        </div>
+                        <!-- <div class="mt-3 flex flex-wrap gap-2 text-xs text-slate-600">
+                            <a href="https://play.google.com/store/apps/details?id=sa.app.famcare.specialist" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 rounded-full bg-blue-50 text-blue-700 px-2.5 py-1 font-medium hover:bg-blue-100 transition-colors">
+                                <img src="assets/famcare-specialist-icon.png" alt="Famcare Specialist" class="h-4 w-4 object-cover rounded-full">
+                                Specialist
+                            </a> -->
+                            <!-- <a href="https://play.google.com/store/apps/details?id=sa.app.aytamna" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 rounded-full bg-green-50 text-green-700 px-2.5 py-1 font-medium hover:bg-green-100 transition-colors">
+                                <img src="assets/aytamna-icon.png" alt="Aytamna" class="h-4 w-4 object-cover rounded-full">
+                                Aytamna
+                            </a>
+                            <a href="https://apps.apple.com/app/%D8%A3%D9%8A%D8%AA%D8%A7%D9%85%D9%86%D8%A7-%D9%85%D8%B7%D9%85%D8%A6%D9%86%D9%88%D9%86/id6752954421" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 rounded-full bg-slate-100 text-slate-700 px-2.5 py-1 font-medium hover:bg-slate-200 transition-colors">
+                                <img src="assets/aytamna-icon.png" alt="Aytamna App Store" class="h-4 w-4 object-cover rounded-full">
+                                Aytamna
+                            </a>
+                            <a href="https://apps.apple.com/app/%D9%81%D8%A7%D9%85%D9%83%D9%8A%D8%B1-%D8%AC%D9%84%D8%B3%D8%A7%D8%AA-%D9%86%D9%81%D8%B3%D9%8A%D8%A9-%D9%88%D8%A7%D8%AC%D8%85%D8%A7%D8%B9%D9%8A%D8%A9/id1517781498" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 rounded-full bg-slate-100 text-slate-700 px-2.5 py-1 font-medium hover:bg-slate-200 transition-colors">
+                                <img src="assets/famcare-specialist-icon.png" alt="Famcare Specialist App Store" class="h-4 w-4 object-cover rounded-full">
+                                Specialist
+                            </a>
+                        </div> -->
+                    </div>
+                </div>
+
+                <div class="project-card bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="h-48 bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center p-6 relative">
+                        <img src="assets/easycare-icon.png" alt="EazyCare app icon" class="h-24 w-24 object-cover rounded-2xl shadow-lg ring-4 ring-white">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-xl text-slate-900">EazyCare</h3>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4 flex-grow">Marketplace for labs and radiology services with customer and provider workflows, service discovery, and bookings.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-50 text-blue-700 text-xs px-2.5 py-1 rounded font-medium">Flutter</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded font-medium">GetX</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded font-medium">Riverpod</span>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-slate-100 text-slate-500 mt-auto">
+                            <a class="project-store-link hidden" data-url="" target="_blank" rel="noopener noreferrer" aria-label="Google Play for EazyCare">
+                                <i class="fa-brands fa-google-play hover:text-green-600 cursor-pointer text-lg transition-colors" title="Google Play"></i>
+                            </a>
+                            <a class="project-store-link" data-url="https://apps.apple.com/us/app/eazycare/id1639851786" target="_blank" rel="noopener noreferrer" aria-label="Apple App Store for EazyCare">
+                                <i class="fa-brands fa-apple hover:text-slate-900 cursor-pointer text-xl transition-colors" title="App Store"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="h-48 bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center p-6 relative">
+                        <img src="assets/famcare-specialist-icon.png" alt="Famcare Specialist app icon" class="h-24 w-24 object-cover rounded-2xl shadow-lg ring-4 ring-white">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-bold text-xl text-slate-900 mb-2">Famcare Specialist</h3>
+                        <p class="text-slate-600 text-sm mb-4 flex-grow">Specialist-facing healthcare app for managing consultations, appointments, and patient care workflows.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-50 text-blue-700 text-xs px-2.5 py-1 rounded font-medium">Flutter</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded font-medium">BLoC</span>
+                            <span class="bg-green-50 text-green-700 text-xs px-2.5 py-1 rounded font-medium">Healthcare</span>
+                        </div>
+                       <div class="flex items-center gap-3 pt-4 border-t border-slate-100 text-slate-500 mt-auto">
+
+                        <a class="project-store-link" data-url="https://play.google.com/store/apps/details?id=sa.app.famcare.specialist" target="_blank" rel="noopener noreferrer" aria-label="Google Play for Famcare Specialist">
+                                <i class="fa-brands fa-google-play hover:text-slate-900 cursor-pointer text-xl transition-colors" title="App Store"></i>
+                            </a>
+                         <a class="project-store-link" data-url="https://apps.apple.com/us/app/famcare-consultant/id1532640982" target="_blank" rel="noopener noreferrer" aria-label="Apple App Store for Famcare Specialist">
+                                <i class="fa-brands fa-apple hover:text-slate-900 cursor-pointer text-xl transition-colors" title="App Store"></i>
+                            </a>
+                            </div>
+                    </div>
+                </div>
+
+                <div class="project-card bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="h-48 bg-gradient-to-br from-green-50 to-emerald-100 flex items-center justify-center p-6 relative">
+                        <img src="assets/aytamna-icon.png" alt="Aytamna app icon" class="h-24 w-24 object-cover rounded-2xl shadow-lg ring-4 ring-white">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-bold text-xl text-slate-900 mb-2">Aytamna</h3>
+                        <p class="text-slate-600 text-sm mb-4 flex-grow">Arabic healthcare experience focused on accessible consultations, appointments, and patient services.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-50 text-blue-700 text-xs px-2.5 py-1 rounded font-medium">Flutter</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded font-medium">RTL</span>
+                            <span class="bg-green-50 text-green-700 text-xs px-2.5 py-1 rounded font-medium">Healthcare</span>
+                        </div>
+                        <div class="mt-auto flex items-center gap-3 text-slate-500">
+                            <a href="https://play.google.com/store/apps/details?id=sa.app.aytamna" target="_blank" rel="noopener noreferrer" aria-label="Google Play for Aytamna">
+                                <i class="fa-brands fa-google-play hover:text-green-600 cursor-pointer text-lg transition-colors" title="Google Play"></i>
+                            </a>
+                            <a href="https://apps.apple.com/app/%D8%A3%D9%8A%D8%AA%D8%A7%D9%85%D9%86%D8%A7-%D9%85%D8%B7%D9%85%D8%A6%D9%86%D9%88%D9%86/id6752954421" target="_blank" rel="noopener noreferrer" aria-label="Apple App Store for Aytamna">
+                                <i class="fa-brands fa-apple hover:text-slate-900 cursor-pointer text-xl transition-colors" title="App Store"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="h-48 bg-gradient-to-br from-cyan-50 to-blue-100 flex items-center justify-center p-6 relative">
+                        <img src="assets/fakeeh-icon.png" alt="Fakeeh app icon" class="h-24 w-24 object-cover rounded-2xl shadow-lg ring-4 ring-white">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-xl text-slate-900">Fakeeh</h3>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4 flex-grow">Healthcare and service experience app with strong patient flow and digital care operations.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-50 text-blue-700 text-xs px-2.5 py-1 rounded font-medium">Flutter</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded font-medium">Healthcare</span>
+                            <span class="bg-cyan-50 text-cyan-700 text-xs px-2.5 py-1 rounded font-medium">Team Build</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="h-48 bg-gradient-to-br from-sky-50 to-cyan-100 flex items-center justify-center p-6 relative">
+                        <img src="assets/ffm-icon.png" alt="FFM app icon" class="h-24 w-24 object-cover rounded-2xl shadow-lg ring-4 ring-white">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-xl text-slate-900">FFM</h3>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4 flex-grow">Healthcare and service-focused app designed for streamlined user engagement and booking workflows.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-50 text-blue-700 text-xs px-2.5 py-1 rounded font-medium">Flutter</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded font-medium">Healthcare</span>
+                            <span class="bg-cyan-50 text-cyan-700 text-xs px-2.5 py-1 rounded font-medium">Services</span>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-slate-100 text-slate-500 mt-auto">
+                            <a class="project-store-link hidden" data-url="" target="_blank" rel="noopener noreferrer" aria-label="Google Play for FFM">
+                                <i class="fa-brands fa-google-play hover:text-green-600 cursor-pointer text-lg transition-colors" title="Google Play"></i>
+                            </a>
+                            <a class="project-store-link" data-url="https://apps.apple.com/us/app/%D8%B4%D9%87%D9%85-%D9%83%D9%8A%D8%B1/id6673897922" target="_blank" rel="noopener noreferrer" aria-label="Apple App Store for FFM">
+                                <i class="fa-brands fa-apple hover:text-slate-900 cursor-pointer text-xl transition-colors" title="App Store"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="h-48 bg-gradient-to-br from-violet-50 to-purple-100 flex items-center justify-center p-6 relative">
+                        <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-violet-500 to-purple-600 text-white font-bold text-xl shadow-lg ring-4 ring-white flex items-center justify-center text-center p-2 leading-tight">Agent<br/>Backend</div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-xl text-slate-900">Agent Backend System</h3>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4 flex-grow">A robust backend architecture designed for orchestrating autonomous AI agents. Features scalable task execution, LLM integration, and efficient state management for intelligent workflows.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-violet-50 text-violet-700 text-xs px-2.5 py-1 rounded font-medium">Python</span>
+                            <span class="bg-purple-50 text-purple-700 text-xs px-2.5 py-1 rounded font-medium">AI Agents</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded font-medium">System Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="h-48 bg-gradient-to-br from-blue-50 to-cyan-100 flex items-center justify-center p-6 relative">
+                        <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-blue-500 to-cyan-500 text-white font-bold text-xl shadow-lg ring-4 ring-white flex items-center justify-center text-center p-2 leading-tight">Flutter<br/>Audit</div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-xl text-slate-900">Flutter Audit Agent</h3>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4 flex-grow">A specialized AI assistant that automates code reviews, performance profiling, and architecture audits for Flutter applications, ensuring adherence to clean code principles.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-50 text-blue-700 text-xs px-2.5 py-1 rounded font-medium">AI Assistant</span>
+                            <span class="bg-cyan-50 text-cyan-700 text-xs px-2.5 py-1 rounded font-medium">Flutter</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded font-medium">Code Analysis</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="h-48 bg-gradient-to-br from-rose-50 to-orange-100 flex items-center justify-center p-6 relative">
+                        <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-rose-500 to-orange-500 text-white font-bold text-xl shadow-lg ring-4 ring-white flex items-center justify-center text-center p-2 leading-tight">Cyber<br/>Security</div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-xl text-slate-900">Cyber Security Agent</h3>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4 flex-grow">An autonomous security agent focused on vulnerability scanning, threat modeling, and automated penetration testing workflows, leveraging AI to identify and mitigate risks.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-rose-50 text-rose-700 text-xs px-2.5 py-1 rounded font-medium">Cyber Security</span>
+                            <span class="bg-orange-50 text-orange-700 text-xs px-2.5 py-1 rounded font-medium">AI Agents</span>
+                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded font-medium">Automation</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="bg-slate-900 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-10 mb-12">
+                
+                <div class="text-center md:text-left">
+                    <h2 class="text-2xl font-bold text-white mb-4">Let's build something great.</h2>
+                    <p class="text-slate-400 mb-6 max-w-sm">I'm currently available for freelance work and exciting part-time opportunities. Let's connect!</p>
+                    <!-- <button id="download-cv" type="button" class="bg-white/10 hover:bg-white/20 text-white border border-white/20 px-6 py-3 rounded-lg font-medium transition-all inline-flex items-center gap-2">
+                        <i class="fa-solid fa-download"></i> Download CV (PDF)
+                    </button> -->
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-slate-300">
+                    <a href="mailto:amjedjust@gmail.com" class="flex items-center gap-4 hover:text-flutter transition-colors p-3 rounded-lg hover:bg-white/5">
+                        <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-xl">
+                            <i class="fa-regular fa-envelope"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-bold tracking-wider mb-0.5">Email</p>
+                            <p class="font-medium">amjedjust@gmail.com</p>
+                        </div>
+                    </a>
+                    
+                    <a href="https://wa.me/967776399500" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 hover:text-green-400 transition-colors p-3 rounded-lg hover:bg-white/5">
+                        <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-xl">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-bold tracking-wider mb-0.5">WhatsApp</p>
+                            <p class="font-medium">+(967) 776399500</p>
+                        </div>
+                    </a>
+                    
+                    <a href="https://github.com/Amjedgit" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 hover:text-white transition-colors p-3 rounded-lg hover:bg-white/5">
+                        <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-xl">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-bold tracking-wider mb-0.5">GitHub</p>
+                            <p class="font-medium">Amjedgit</p>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.linkedin.com/in/amjad-alhitary-883aab180" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 hover:text-blue-400 transition-colors p-3 rounded-lg hover:bg-white/5">
+                        <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-xl">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-bold tracking-wider mb-0.5">LinkedIn</p>
+                            <p class="font-medium">Amjad Al-Hitary</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-slate-800 text-center flex flex-col md:flex-row justify-between items-center gap-4">
+               
+                <p class="text-slate-500 text-sm">&copy; 2026 Amjad Al-Hitary. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

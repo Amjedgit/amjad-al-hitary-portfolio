@@ -1,0 +1,195 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F8FAFC;
+}
+
+.glass-nav {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Animated gradient name text */
+@keyframes gradient-shift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #02569B 0%, #47C5FB 50%, #02569B 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradient-shift 4s ease-in-out infinite;
+}
+
+.profile-portrait {
+    background: linear-gradient(145deg, #dbeafe, #ffffff);
+}
+
+.profile-portrait img {
+    object-position: center top;
+}
+
+.floating-icon-slow {
+    animation-duration: 3s;
+}
+
+.floating-icon-slower {
+    animation-duration: 4s;
+}
+
+/* ===== Professional Enhancements ===== */
+
+/* Scroll progress bar */
+#scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #02569B, #47C5FB);
+    z-index: 100;
+    width: 0%;
+    transition: width 0.05s linear;
+    pointer-events: none;
+}
+
+/* Section reveal animations */
+#about, #skills, #projects {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#about.revealed, #skills.revealed, #projects.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* About card hover lift */
+#about .bg-slate-50 {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#about .bg-slate-50:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
+}
+
+/* Skill card enhanced hover */
+#skills .bg-white {
+    transition: all 0.3s ease;
+}
+
+#skills .bg-white:hover {
+    box-shadow: 0 8px 30px rgba(2, 86, 155, 0.1);
+}
+
+/* Project filter buttons */
+.filter-btn {
+    cursor: pointer;
+    border: none;
+    outline: none;
+    background-color: #f1f5f9;
+    color: #475569;
+}
+
+.filter-btn:hover {
+    background-color: #e2e8f0;
+}
+
+.filter-btn.active {
+    background-color: #02569B;
+    color: white;
+    box-shadow: 0 4px 14px rgba(2, 86, 155, 0.3);
+}
+
+.filter-btn.active:hover {
+    background-color: #014a85;
+}
+
+/* Filtered project card animation */
+.project-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.project-card.filter-hidden {
+    display: none;
+}
+
+.project-card.filter-show {
+    animation: fadeInUp 0.4s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Stat counter pop effect */
+@keyframes stat-pop {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+.stat-counter.done {
+    animation: stat-pop 0.4s ease;
+}
+
+/* Active nav link indicator (desktop only) */
+@media (min-width: 768px) {
+    nav a.nav-active {
+        color: #02569B !important;
+        position: relative;
+    }
+
+    nav a.nav-active::after {
+        content: '';
+        position: absolute;
+        bottom: -4px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 6px;
+        height: 6px;
+        background-color: #02569B;
+        border-radius: 50%;
+    }
+}
+
+/* Footer gradient */
+#contact {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+}
+
+/* Accessibility: reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    #about, #skills, #projects {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .gradient-text {
+        animation: none;
+    }
+
+    .project-card.filter-show {
+        animation: none;
+    }
+
+    .stat-counter.done {
+        animation: none;
+    }
+}
